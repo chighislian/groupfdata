@@ -1,0 +1,33 @@
+4
+3. The Accent -
+In words with V-C-V (vowel-consonant-vowel) structure the stress falls on the last
+vowel.
+E.g.: aba = daddy; adi = how many?
+In words with V-C-V-C the stress falls on the last vowel.
+E.g.: olik = bat; olam = fig tree.
+In words with C-V-C-V the stress falls on the stem-vowel.
+E.g.: balo = to spoil; bino = to come.
+In words with V-C-V-C-V the stress falls on the central vowel.
+E.g.: aboro = eight; adobo = leper.
+The stress retains the same position even when the word is suffixed or prefixed.
+E.g. : potoni = your field; akonyowu = I help you.
+4. The tone
+Largo is a tonal language. So the tone (high or low) is very important. Some words
+may be distinguished by the tone alone.
+As this Grammar is just a first approach or description of the Lano language, only
+the high tone will be noted here.
+E.g.: kal (low tone) = courtyard / kdl (high tone) = millet
+APPENDIX
+The Lano language doesn’t have a written tradition, and therefore is necessary to fix
+an orthography: here follow some rules, mainly taken from a study on Lwoo language
+by G.A.R. Savage.
+Double Consonants are not to be written except in the following cases:
+a) before a suffix indicating the indirect object:
+e.g.: ocwalla cente = they sent me (some) money
+akélligi dek = 1 brought (some) vegetable to them
+but: ocwala Lira = they sent me to Lira (direct object)
+b) in the reflexive form of the verb:
+e.g.: wan olwokere = we have washed ourselves
+but: wan olwoke = we have washed him (direct object)
+c) before demonstratives (words which point out the noun):
+e.g.: kom-mi (this chair), kom-mo (that chair)
